@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./PFPsq.jpg" alt="Angelo Diaz" width="150">
-</p>
-
 <h1 align="center">Angelo Diaz</h1>
 
 <p align="center">
