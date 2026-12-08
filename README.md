@@ -1,8 +1,9 @@
+
 <h1 align="center">Angelo Diaz</h1>
 
 <p align="center">
   <strong>Software Engineering Student at Florida Gulf Coast University</strong><br>
-  C++ • Linux • Backend Systems • Quantitative Development
+  C++ • Linux • Quantitative Development • Backend & Systems Engineering
 </p>
 
 <p align="center">
@@ -15,107 +16,105 @@
 
 ## About Me
 
-I am a Software Engineering student at Florida Gulf Coast University, expecting to complete my B.S. in May 2028.
+I am a Software Engineering major studying at Florida Gulf Coast University where I will earn my B.S. in May 2028.
 
-I was admitted to FGCU's Combined B.S. in Software Engineering/M.S. in Computer Science Program and plan to pursue a Data Science concentration. I was named to the Dean's List for Spring 2026.
+I have been admitted to the Combined B.S. in Software Engineering and M.S. in Computer Science program at FGCU and plan to specialize in Data Science. I have been placed on the Dean's List for Spring 2026.
 
-My primary career interest is quantitative development, with backend infrastructure, systems software, C++, data engineering, and related software-engineering roles as additional targets.
+My technical interests include quantitative software development, modern C++, Linux system programming, backend systems, algorithms, and performance software engineering.
 
-I am preparing for Summer 2027 internships.
+At the moment, I am searching for Summer 2027 internships.
 
-## Current Focus
+## Current Interests
 
-- Developing C++20 and Linux skills through Hydra-Quant
-- Studying data structures and algorithms
-- Building experience with Git, GitHub, GNU Make, CMake, and Linux development
-- Improving project testing, documentation, and reproducibility
-- Preparing for software-engineering and quantitative-development interviews
+- Development of Hydra-Quant, which is a C++20 project of the quantitative trading platform
+- Applying algorithms and data structures to solve difficult engineering problems
+- Developing software and network infrastructure on Linux
+- Expanding my expertise in software architecture, testing, and performance engineering
 
 ## Featured Projects
 
-### [Hydra-Quant](https://github.com/angelodiazz/hydra-quant) — In Progress
+### [Hydra-Quant](https://github.com/angelodiazz/hydra-quant) — In Development
 
-An in-development C++20 and Linux systems-engineering project intended to grow into a deterministic market-data replay and simulated-execution platform.
+Deterministic market data replay and simulated execution with C++ and Linux.
 
-Current work includes:
+- Modular systems design
+- Systems built using GNU Make with compiler warning enabled.
+- Linux remote development using SSH
+- Version control system Git, developing using worktrees
+- Technical architecture documentation and milestone documentation
 
-- Ubuntu virtual-machine and SSH development environment
-- C++20 GNU Make build
-- Git and GitHub repository workflow
-- Isolated Git worktrees for controlled development and review
-- Architecture, roadmap, decision, status, and development documentation
+Milestone currently in development: R1 – Verification and Domain Foundation
 
-Market-data ingestion, deterministic replay, risk controls, execution simulation, automated testing, concurrency, and performance benchmarking remain planned work.
+Market data ingest, deterministic replay, automated testing, execution simulation, risk controls, and benchmarking are all still planned features.
 
-### [Payroll Management System](https://github.com/angelodiazz/payroll-management-system)
+### [FGCU Campus Routes](https://github.com/angelodiazz/DAA-Campus-Project)
 
-A C++17 payroll application with Qt 6 and console interfaces built around the same employee and payroll design.
+A campus tour and route optimization program in C++ which will find the best routes to take around Florida Gulf Coast University.
 
-Implemented concepts include:
+- Weighted adjacency list graph with 80 vertices and 288 edges
+- Dijkstra’s shortest distance algorithm and fastest time algorithms
+- Indexed binary min heap
+- Traveling salesman problem and nearest neighbor route optimization algorithms
+- Web server and user interface in Python
+- CMake build system
 
-- Abstract classes and runtime polymorphism
-- Hourly and salaried employee models
-- Templates and lambda expressions
-- Input validation and exception handling
-- CMake-based builds
+### Linux Network Infrastructure
 
-### [Student Record System](https://github.com/angelodiazz/student-record-system)
+Linux network distributed using DNS, web services, secure networking, and system administration.
 
-A C++17 command-line application for managing student records.
+- Four VMs running Red Hat Linux version 10 connected using ZeroTier
+- Web services through Apache and PHP-FPM
+- DNS hostname lookup
+- Secure networking using HTTPS/TLS/SELinux/firewalls
+- Access to system administration
+- Diagnostics and backup of services
 
-Implemented features include:
+## Additional Projects
 
-- Create, read, update, and delete operations
-- ID and last-name searches
-- CSV persistence
-- Input validation
-- Filesystem-based storage
-
-### [Soccer Stats Tracker](https://github.com/angelodiazz/soccer-stats-tracker)
-
-A C++17 command-line application for recording and analyzing soccer player statistics.
-
-Implemented features include:
-
-- Player and match-stat management
-- CSV import and export
-- Goals, assists, and minutes-per-match calculations
-- Player and team summaries
-
-### [GPA Calculator](https://github.com/angelodiazz/gpa-calculator)
-
-A C++17 command-line application that calculates weighted and unweighted GPA values.
-
-Implemented features include:
-
-- Letter-grade normalization
-- Credit-weighted GPA calculations
-- Weighted and unweighted GPA calculations
-- Input validation
-- CSV import and export
+| Project | Description |
+|---|---|
+| [Payroll Management System](https://github.com/angelodiazz/payroll-management-system) | C++ payroll application with Qt and console interfaces |
+| [Student Record System](https://github.com/angelodiazz/student-record-system) | C++ CRUD application with CSV persistence |
+| [Soccer Stats Tracker](https://github.com/angelodiazz/soccer-stats-tracker) | Statistical data processing and player analysis |
+| [GPA Calculator](https://github.com/angelodiazz/gpa-calculator) | Weighted and unweighted GPA calculations |
 
 ## Technical Skills
 
 | Category | Technologies |
 |---|---|
-| Languages | C++17, C++20, Python |
-| Libraries and Frameworks | Standard Template Library, Qt 6 |
-| Systems and Build Tools | Linux, GNU Make, CMake, GCC |
+| Languages | C++, Python, Bash |
+| Libraries | STL, Qt |
+| Systems | Linux, Ubuntu, RHEL 10 |
+| Build Tools | GNU Make, CMake, GCC |
+| Infrastructure | Apache, PHP-FPM, DNS, SSH, ZeroTier |
+| Security | TLS, SELinux, firewalld |
 | Development Tools | Git, GitHub, CLion, VS Code, Cursor |
-| Core Knowledge | Data Structures and Algorithms, Object-Oriented Programming, File I/O |
+| Core Knowledge | Algorithms, Data Structures, Graph Theory, OOP, Operating Systems, Software Architecture |
 
 ## Algorithm Practice
 
-My data-structures and algorithms work is available in the [NeetCode Submissions](https://github.com/angelodiazz/neetcode-submissions) repository.
+My data structures and algorithms practice is available in the [NeetCode Submissions](https://github.com/angelodiazz/neetcode-submissions) repository.
 
 ## Education
 
 **Florida Gulf Coast University**
 
-- B.S. in Software Engineering, expected May 2028
+- B.S. in Software Engineering — Expected May 2028
 - Admitted to the Combined B.S./M.S. Program in Computer Science
 - Planned Data Science concentration
 - Dean's List — Spring 2026
+
+### Relevant Coursework
+
+- Design & Analysis of Algorithms
+- Operating Systems
+- Systems Administration & Programming
+- Software Engineering Fundamentals
+- Data Structures & Algorithms
+- Object-Oriented Programming in C++
+- Computer Organization & Assembly Language
+- Discrete Mathematics
+- Computer Security
 
 ## Contact
 
